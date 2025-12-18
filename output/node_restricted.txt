@@ -1,0 +1,16 @@
+=== Node.js Permissionテスト ===
+バージョン: v25.2.1
+
+--- ファイルシステムアクセス ---
+  allowed/safe.txt: 読み取り可能
+  restricted/secret.txt: 読み取り拒否 (ERR_ACCESS_DENIED)
+  allowed/write_test.txt: 書き込み可能
+  restricted/write_test.txt: 書き込み拒否 (ERR_ACCESS_DENIED)
+
+--- Child Process実行 ---
+  Child Process実行失敗 (ERR_ACCESS_DENIED)
+
+--- ネットワークアクセス ---
+  fetch: アクセス拒否 (fetch failed)
+
+=== テスト完了 ===

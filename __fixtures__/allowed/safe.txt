@@ -1,0 +1,2 @@
+This is allowed content.
+Access should be permitted.

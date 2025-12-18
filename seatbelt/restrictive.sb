@@ -1,0 +1,10 @@
+;; Restrictive Profile
+;; Usage: sandbox-exec -D DENY_PATH=/path/to/dir -f restrictive.sb node script.js
+;; WHY Blacklist? - システムパスなどの許可も記述する必要があり、面倒…
+
+(version 1)
+
+(allow default)
+(deny network*)
+(deny file-read* (subpath (param "DENY_PATH")))
+(deny file-write* (subpath (param "DENY_PATH")))

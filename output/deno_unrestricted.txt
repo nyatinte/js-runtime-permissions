@@ -1,0 +1,20 @@
+=== Deno Permissionテスト ===
+バージョン: 2.6.1
+
+--- ファイルシステムアクセス ---
+  allowed/safe.txt: 読み取り可能
+  restricted/secret.txt: 読み取り可能 (セキュリティ問題)
+  allowed/write_test.txt: 書き込み可能
+  restricted/write_test.txt: 書き込み可能 (セキュリティ問題)
+
+--- Child Process実行 ---
+  === Child Process内Permissionテスト ===
+    許可ファイル読み取り: 成功
+    制限ファイル読み取り: 成功 (Permission未継承)
+    ネットワークアクセス: 成功 (Permission未継承)
+  
+
+--- ネットワークアクセス ---
+  fetch: アクセス可能 (ステータス 200)
+
+=== テスト完了 ===

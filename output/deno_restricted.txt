@@ -1,0 +1,16 @@
+=== Deno Permissionテスト ===
+バージョン: 2.6.1
+
+--- ファイルシステムアクセス ---
+  allowed/safe.txt: 読み取り可能
+  restricted/secret.txt: 読み取り拒否 (NotCapable)
+  allowed/write_test.txt: 書き込み可能
+  restricted/write_test.txt: 書き込み拒否 (NotCapable)
+
+--- Child Process実行 ---
+  Child Process実行失敗 (NotCapable)
+
+--- ネットワークアクセス ---
+  fetch: アクセス拒否 (NotCapable)
+
+=== テスト完了 ===
